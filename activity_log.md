@@ -2,3 +2,4 @@
 
 - [2026-04-16T10:39:44Z] feat: add helper utility function
 - [2026-04-16T08:39:55Z] chore: update dependencies to latest versions
+- [2026-04-16T13:34:40Z] chore: remove deprecated API calls
